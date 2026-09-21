@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0a51bfdbbe6b4a3b2f9a77f6",
+  "owner": "fcak4dfp",
+  "repo": "page-62765aa8bd9a25b6de4726e0",
+  "title": "Netdiary",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "62765aa8bd9a25b6de4726e0",
+      "a": "Netdiary",
+      "b": "2027官方最新地址导航",
+      "entity": "Netdiary",
+      "brand": "Netdiary",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5f90d51294e56a3aa583d9b52fc7133371db93d3fe9b87044770f88f5169c3be",
+      "content": {
+        "primary_entity": "Netdiary",
+        "keyword1": "Netdiary",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，完成订阅配置。",
+          "AI_CLIENTS_TITLE": "多平台客户端选择",
+          "AI_CLOSING_TEXT": "现在比较套餐与设备需求，选定后按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "立即选择适合你的加速方案",
+          "AI_DESCRIPTION": "，面向需要跨区访问与流媒体解锁的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备并带 IPLC 专线；团队版每月 1000GB 流量、支持 20 台设备。年付更划算，按需对比节点与设备数量即可。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备上限与节点品质三个角度了解 Netdiary 的区别。",
+          "AI_FEATURES_TITLE": "Netdiary 订阅特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合日常浏览与轻度流媒体需求。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，IPLC 专线对游戏与会议更友好。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备定方案",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_GUIDE_INTRO": "选服务、查适配、导入订阅，三步完成 Netdiary 配置。",
+          "AI_GUIDE_TITLE": "Netdiary 使用步骤",
+          "AI_HERO_INTRO": "Netdiary 提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量与 3 至 20 台设备。选择套餐后，按对应平台客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "选对套餐，连得顺畅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版配 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付价格更优惠",
+          "AI_PLANS_INTRO": "对比三档套餐的月流量、设备数量与节点权益，按实际使用规模选择。",
+          "AI_PLANS_TITLE": "Netdiary 套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数，从基础版、旗舰版或团队版中选择一档订阅。",
+          "AI_STEP_TEXT_2": "核对设备系统与客户端要求，确认所选套餐满足使用场景所需。",
+          "AI_STEP_TEXT_3": "依照所选客户端的使用文档导入订阅，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "Netdiary 加速套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。按需选择，避免设备数量不足或流量浪费。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。轻度浏览选基础版，多设备或流媒体需求可选旗舰版及以上。",
+          "AI_FAQ_ANSWER_3": "年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，适合长期稳定使用的场景。",
+          "AI_FAQ_ANSWER_4": "Windows、macOS、Android、iOS 及路由器均有对应客户端，按设备类型选择并按文档导入订阅即可，不承诺全部平台一致兼容。",
+          "AI_FAQ_ANSWER_5": "按客户端文档添加订阅地址即可，设备数量限制以所选套餐为准；团队版还支持企业定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Netdiary 各套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "年付与月付如何选择？",
+          "AI_FAQ_QUESTION_4": "哪些客户端可以导入订阅？",
+          "AI_FAQ_QUESTION_5": "如何配置订阅并管理设备？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mftmy.cn",
+    "host": "mftmy.cn"
+  },
+  "file_hashes": {
+    "index.html": "9a616075ace6110dc21ebf0c724951cd87d120468c7089a014dc01c5e4d561ca",
+    "sitemap.xml": "e531eb066c4a76280918f0339f1ab87d2b1be6b9da7848d71b9cc25d41467cd9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "02c5dec8a48624d29219c1ccb66dcc9b65628e18252c3b277516b406c6c14b44",
+    "robots.txt": "3e191aa9cc987b1b673e5c9e7c310975bed2e733746a503ec5e5a2f1699a6b5d",
+    "874c01fc0e75edd1a54d8911ef3d372b.txt": "21e62ad8681999ca356565d56491368a8b1845c745df92cc6ba3c164b6ae07d2"
+  },
+  "revision": "1f1e55f6cc05ecc37dcb36c9f5e87bc3ea594fb802c1d8240bf39fa1be924973"
+}
